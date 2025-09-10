@@ -20,8 +20,8 @@ A Laravel 12-based web application for managing products, including CRUD operati
 
 1. **Clone the repository:**
    ```sh
-   git clone <repository-url>
-   cd product-management-system
+   git clone https://github.com/codeshabi/laravel-product-management.git
+   cd laravel-product-management
    ```
 
 2. **Install PHP dependencies:**
